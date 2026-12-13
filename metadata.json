@@ -1,0 +1,6 @@
+{
+  "name": "FrameType Studio",
+  "description": "AI-powered video captioning, subtitle timing editor, burned-in video export, and editable layered SVG graphics studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
